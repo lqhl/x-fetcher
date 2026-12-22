@@ -1,5 +1,7 @@
 # x-fetcher
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 `x-fetcher` fetches public tweets from X with an authenticated browser-cookie session and stores them in a single multi-user SQLite database. It is designed for repeatable research ingestion: date-windowed fetching, SQLite upserts, resumable window state, and post-fetch coverage validation.
 
 The current implementation uses:
